@@ -9,6 +9,7 @@ alphabetical order.
 
 | Tech | What it is | Added |
 |---|---|---|
+| [/doctor prompt-audit (Claude Code)](https://code.claude.com/docs/en/memory#audit-your-instruction-files) | Claude Code command that audits CLAUDE.md, skills and hooks for stale or conflicting instructions | 2026-11-28 |
 | [Cicada](https://cicada.indaloop.app/) | Open-source desktop/Android app for live captions, real-time voice translation and notes on any call | 2026-11-27 |
 | [Cloudflare Code Mode](https://developers.cloudflare.com/agents/tools/codemode/) | Agents write code that calls MCP/tools as typed methods, run in a sandbox, instead of one call each | 2026-10-28 |
 | [Craft Anything (ArtCraft)](https://getartcraft.com/apps/craft-anything) | Study a site, app or game with evidence-backed tools, then rebuild your own with a coding agent | 2026-11-05 |
