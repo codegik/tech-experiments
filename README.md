@@ -54,6 +54,7 @@ alphabetical order.
 | Tech | What it is | Added |
 |---|---|---|
 | [e2e (TesterArmy)](https://github.com/tester-army/e2e) | E2E testing framework for web and mobile: an agent drives the app from natural-language goals | 2026-10-28 |
+| [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | Claude Code agents test your app on 20 iOS/Android emulators in parallel on free GitHub runners | 2026-11-29 |
 
 ## Web Standards
 
