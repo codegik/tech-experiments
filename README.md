@@ -34,6 +34,7 @@ alphabetical order.
 | [Kiri](https://runkiri.com) | Rust container runtime replacing Docker Desktop/OrbStack; speaks Docker API, ~2.5 ms starts | 2026-11-04 |
 | [Rune](https://github.com/anomalyco/rune) | Native GPU-rendered Rust UI framework; headless mode lets agents render to PNG and drive the app | 2026-11-15 |
 | [Scala Native](https://scala-native.org/en/latest/) | Ahead-of-time compiler (LLVM) that turns Scala into native binaries: fast startup, no JVM, C interop | 2026-11-22 |
+| [tunnelto](https://tunnelto.dev) | Open-source Rust CLI exposing a local web server at a public URL (ngrok alternative) | 2026-12-01 |
 | [UI SDK (Vercel)](https://ui-sdk.dev/) | Vercel's 50+ UI behaviors (focus, popups, selection) for agents to build and drive components | 2026-11-20 |
 
 ## LLM Customization
