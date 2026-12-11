@@ -42,10 +42,25 @@ Don't use for: receipts or purchases (those go to the `recibos` skill).
    matches the photo/caption and a developer audience. Don't ask, the user
    chose "pick the most likely and say which". Done when `web_extract` of the
    URL confirms it is that product's own page.
+   - Fast repo check: `curl -s https://api.github.com/repos/<owner>/<repo> | jq -r '.description,.homepage,.license.spdx_id,.stargazers_count,.pushed_at'`.
+     Prefer `.homepage` when it is the product's own site. To find a repo by
+     name: `api.github.com/search/repositories?q=<name>+in:name`.
+   - Same-name copies (template forks, mirrors with 0 stars): pick the origin
+     repo the others were copied from, and say so in the reply.
+   - A video that only shows a concept ("software factory", "graph
+     engineering"): list the concrete tool the video points to, not the idea.
+   - A built-in feature of a bigger tool (e.g. a Claude Code command): link the
+     official docs anchor for it.
 3. **Already listed?** `./techs.sh list`. If it's there (same name or same
    link), reply that it's already in the category and stop.
 4. **Describe and categorize.** Description: one line in English, ≤ 100 chars,
-   what it is and not marketing, no `|`. Category: reuse an existing one from
+   what it is and not marketing, no `|`. Put it in a shell var and pass that
+   same var to `add` in the same command: `D="..."; echo ${#D}` — then
+   `--desc "$D"` only if ≤ 100. `techs.sh add`/`check` do NOT enforce the
+   limit, so an over-length text lands and needs a fix commit; rewriting the
+   text after measuring a draft is how 101-char rows slipped in. State only what
+   the official page says (don't add capabilities the screenshot implies, e.g.
+   a folder name in the video). Category: reuse an existing one from
    `list` when it fits (case doesn't matter). Create a new one only when none
    fits, using a short plural noun phrase like "AI Agents", "Databases",
    "Observability".
@@ -59,6 +74,10 @@ Don't use for: receipts or purchases (those go to the `recibos` skill).
    `Added <Name> to <Category>: <url> — <desc>. Commit: <commit url>`.
    If you picked between candidates, add one line: `I picked <url>; the other
    match was <name/url>. Want me to swap it?`
+   Add one line of caveats when they apply: no license detected by GitHub,
+   tiny/new project, creator labeled AI-generated, or hardware requirements the
+   user's machine likely can't meet. End with the new total from `check`.
+   If no category fits well, use the closest one and offer a new category.
 
 Several techs in one photo: repeat steps 2–5 for each, then one publish
 (`"Add A, B and C"`) and one reply listing them all.
