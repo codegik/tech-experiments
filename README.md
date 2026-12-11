@@ -10,6 +10,7 @@ alphabetical order.
 | Tech | What it is | Added |
 |---|---|---|
 | [/doctor prompt-audit (Claude Code)](https://code.claude.com/docs/en/memory#audit-your-instruction-files) | Claude Code command that audits CLAUDE.md, skills and rules for stale or conflicting instructions | 2026-11-28 |
+| [AgentVerse OS](https://github.com/agentverse-os/AgentVerse-OS) | Self-hosted cloud desktop on one Ubuntu server: browser workspaces with VS Code and coding agents | 2026-12-05 |
 | [Cicada](https://cicada.indaloop.app/) | Open-source desktop/Android app for live captions, real-time voice translation and notes on any call | 2026-11-27 |
 | [Cloudflare Code Mode](https://developers.cloudflare.com/agents/tools/codemode/) | Agents write code that calls MCP/tools as typed methods, run in a sandbox, instead of one call each | 2026-10-28 |
 | [Craft Anything (ArtCraft)](https://getartcraft.com/apps/craft-anything) | Study a site, app or game with evidence-backed tools, then rebuild your own with a coding agent | 2026-11-05 |
@@ -21,7 +22,9 @@ alphabetical order.
 | [LangGraph](https://docs.langchain.com/oss/python/langgraph/overview) | Framework for agent graphs: explicit nodes, edges and shared state, with checkpoints and human approval | 2026-10-30 |
 | [OpenBot](https://github.com/CopilotKit/OpenBot) | Self-hosted AI coworkers for teams: own browser, files and granted tools; every action audited | 2026-11-03 |
 | [OpenJarvis](https://openjarvis.stanford.edu/) | Stanford's local-first framework for personal AI agents on your own hardware; cloud is optional | 2026-11-22 |
+| [OpenSRE](https://github.com/Tracer-Cloud/opensre) | Open-source CLI agent that reads a failed CI run, finds the cause and opens a fix for review | 2026-12-03 |
 | [Security Audit skill (Cloudflare)](https://github.com/cloudflare/security-audit-skill) | Cloudflare's agent skill for multi-phase security audits; every finding is independently re-verified | 2026-11-20 |
+| [Threebot](https://threebot.dev/) | Self-hosted personal AI agents on T3 Code: each bot is a thread with memory, routines and a vault | 2026-12-09 |
 | [UTCP](https://www.utcp.io/) | Lets agents call tools directly via their native APIs, without an MCP-style wrapper server | 2026-11-03 |
 
 ## Developer Tools
