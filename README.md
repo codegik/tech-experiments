@@ -35,6 +35,7 @@ alphabetical order.
 | [FyroDB](https://github.com/Rana718/FyroDB) | Rust in-memory DB, drop-in Redis replacement with vector search (HNSW), JSON and Postgres cache | 2026-11-27 |
 | [Handy](https://handy.computer) | Free, open source offline speech-to-text desktop app: press a shortcut, speak, text is typed | 2026-11-04 |
 | [Kiri](https://runkiri.com) | Rust container runtime replacing Docker Desktop/OrbStack; speaks Docker API, ~2.5 ms starts | 2026-11-04 |
+| [Rattle (Anthropic)](https://github.com/anthropics/rattle) | Anthropic's Rust-like dependently-typed language with contracts proved down to x86 machine code | 2026-12-19 |
 | [Rune](https://github.com/anomalyco/rune) | Native GPU-rendered Rust UI framework; headless mode lets agents render to PNG and drive the app | 2026-11-15 |
 | [Scala Native](https://scala-native.org/en/latest/) | Ahead-of-time compiler (LLVM) that turns Scala into native binaries: fast startup, no JVM, C interop | 2026-11-22 |
 | [Snatch](https://snatch.pmnd.re) | macOS per-app firewall with encrypted DNS and WireGuard VPN, controllable by AI agents via MCP | 2026-12-19 |
