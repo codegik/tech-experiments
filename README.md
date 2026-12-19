@@ -54,6 +54,7 @@ alphabetical order.
 |---|---|---|
 | [AirLLM](https://github.com/lyogavin/airllm) | Runs 70B+ LLMs on a single 4GB GPU by loading layers on demand, no quantization needed | 2026-10-24 |
 | [FreeVideo](https://freevideo-community.pages.dev/) | Open-source desktop app that runs MiniMax H3 video generation locally (NVIDIA GPU or Apple silicon) | 2026-11-27 |
+| [Nemotron 3 Ultra (NVIDIA)](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16) | NVIDIA open-weight 550B MoE LLM (55B active), Mamba-2/attention hybrid with 1M-token context | 2026-12-19 |
 | [Project Maya](https://github.com/mw00/project-maya) | Runs giant open LLMs (GLM, DeepSeek, Qwen) on your own GPUs, streaming experts from RAM/SSD | 2026-12-13 |
 
 ## Testing
