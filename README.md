@@ -11,7 +11,7 @@ alphabetical order.
 |---|---|---|
 | [/doctor prompt-audit (Claude Code)](https://code.claude.com/docs/en/memory#audit-your-instruction-files) | Claude Code command that audits CLAUDE.md, skills and rules for stale or conflicting instructions | 2026-11-28 |
 | [AgentVerse OS](https://github.com/agentverse-os/AgentVerse-OS) | Self-hosted cloud desktop on one Ubuntu server: browser workspaces with VS Code and coding agents | 2026-12-05 |
-| [Archify](https://archify.si) | Agent skill that turns ideas, docs or codebases into validated interactive HTML architecture diagrams | 2026-12-22 |
+| [Archify](https://archify.si) | Agent skill turning ideas, docs or codebases into validated interactive HTML architecture diagrams | 2026-12-22 |
 | [Cicada](https://cicada.indaloop.app/) | Open-source desktop/Android app for live captions, real-time voice translation and notes on any call | 2026-11-27 |
 | [Cloudflare Code Mode](https://developers.cloudflare.com/agents/tools/codemode/) | Agents write code that calls MCP/tools as typed methods, run in a sandbox, instead of one call each | 2026-10-28 |
 | [Craft Anything (ArtCraft)](https://getartcraft.com/apps/craft-anything) | Study a site, app or game with evidence-backed tools, then rebuild your own with a coding agent | 2026-11-05 |
